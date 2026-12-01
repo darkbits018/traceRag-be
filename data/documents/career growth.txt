@@ -1,0 +1,47 @@
+﻿current situation :  working, 2 years AI developer officially, done some unpaid unofficial work here and there for 1 year when i was in college, i did BE computer science and engineering technically i should be graduated by 2024 but i do have some backlogs so technically i am not graduated
+here is my linkedin https://www.linkedin.com/in/abhaygp/
+
+tech stack : TBH ive lost touch since the ai ides came, but tech stack is python fast api langchain langgraph postgresql hugging face open ai compatible docker
+
+
+What kind of AI work do you want: building LLM apps and agents, ai orchestration, 3rd party integration, multi ai / agent orchestration backend APIs in python, dbms, deployment sometime 
+
+What projects have you built : in company ive built some, apart from that idk which is good ill attach my github link look into that https://github.com/darkbits018?tab=repositories&type=source
+
+
+Do you already have profiles on X, LinkedIn, and GitHub? : yes 
+Github , linkedin , X 
+
+
+What kind of job are you looking for 
+Full time, part time, freelance 
+AI and python backend  related roles preferable suiting the work ive done before 
+I am in bangalore, may be ill relocate but i do prefer bangalore, 
+I am ok with in office but preferable work from home and hybrid
+I do want weekends off as in 5 day work week and max is 8 hours a day
+Salary expectations 6 - 7 LPA
+
+Apart frome above job expectations 
+If a job require me to travel and see the destinations id love that too 
+Like in royal enfield showroom and all there is a person who organizes the rides and all 
+
+What's your timeline 
+I am currently working in oct 2027 itll be 3 years so, i am ok till then but if i get job early thatd be good like in 5 6 months 
+BTW the current notice period is 2 months 
+And if i get freelance i can do after my day job right without any legal complications ? i can spare 3 hours a day in night 
+
+Are you targeting startups, big tech, or consulting and agencies? 
+Startups early stage 
+Consulting ok agencies ok too but these 2 idk what my role would be 
+I work well solo or in small teams 
+
+How much time can you realistically spend each week on posting, building, and networking? 
+Posting should be easy right ? i can make time whenever even in office lunchbreak maybe ill come up or “build” a work flow or automation pipeline to make it easier 
+Building as in projects ? 1 1.5 hour a day 
+Networking i dont have any experience i did attend some events in persone on weekends but i dont have much experience 
+
+Are you comfortable 
+posting publicly : yes  
+writing threads  :  yes  
+making short videos i can manage without showing face (bit hesitant to do on linkedin but on X totally)
+code and short posts on days i dont have much time
